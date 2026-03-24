@@ -1,0 +1,10 @@
+Actividad: Matrices
+Una cadena de materiales de construcción tiene 5 sucursales y vende 20 productos diferentes. Se desea procesar el movimiento de stock del día.
+Datos de entrada: El sistema recibe registros de ventas sin un orden particular:
+Código de Producto (1 a 20).
+Número de Sucursal (1 a 5).
+Cantidad vendida (un número entero).
+La carga de datos finaliza cuando se ingresa un Código de Producto igual a 0.
+Se pide informar
+Para cada sucursal los códigos de los productos que se vendieron y la cantidad total.
+La sucursal que mayor cantidad de productos haya vendido.
